@@ -1,0 +1,1 @@
+**ADM2** The Chernobyl Exclusion Zone is not represented in Ukraine's ADM2 organization. This is located in northern Ukraine in the ADM1 oblast (region) of Kyiv.
