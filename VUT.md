@@ -1,0 +1,1 @@
+**ADM3** Vanatau does not have an ADM3. It is divided into provinces and municipalities for ADM1 and ADM2, but it is not divided further.
