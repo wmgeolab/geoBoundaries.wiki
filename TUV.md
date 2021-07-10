@@ -1,0 +1,1 @@
+**ADM3** Tuvalu does not have boundaries for ADM3. It is divided into islands and villages for ADM1 and ADM2, but it is not divided further.
