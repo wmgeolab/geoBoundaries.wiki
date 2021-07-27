@@ -1,0 +1,1 @@
+Upon further research, it appears that GRL ADM 2 does not exist, as the sole administrative division is the 5 municipalities and national park that constitute ADM 1.
