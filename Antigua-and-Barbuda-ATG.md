@@ -1,0 +1,1 @@
+Antigua and Barbuda is divided into six parishes and two dependencies, classified as ADM1. There is no ADM2 level for Antigua and Barbuda. 
