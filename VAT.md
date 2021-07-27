@@ -1,0 +1,1 @@
+There is no evidence that The Holy See (VAT) has administrative levels beyond ADM0 that are spatially manifest.
