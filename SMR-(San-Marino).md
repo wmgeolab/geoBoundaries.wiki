@@ -1,0 +1,1 @@
+There is no evidence that SMR (San Marino) has administrative divisions beyond ADM1. San Marino is divided into castelli (municipalities) for ADM1, but it is not divided further.
