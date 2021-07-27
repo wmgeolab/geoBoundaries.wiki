@@ -1,1 +1,1 @@
-There is no evidence that Liechtenstein (LIE) has administrative divisions beyond ADM1. It is divided into municipalities for ADM1, but it is not divided further.
+There is no evidence that Liechtenstein (LIE) has administrative divisions beyond ADM1. Liechtenstein is divided into municipalities for ADM1, but it is not divided further.
