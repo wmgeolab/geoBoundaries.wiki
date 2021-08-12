@@ -1,0 +1,1 @@
+ADM3 uses Lee Berryman as a source because he cleaned up holes and classifications that came with the raw data from OSM.  Lee used OSM to determine when a name or classification had changed. In most cases it was a classification shift from County to City with the original name retained but in a few cases the name changed between 2010 and 2021.
