@@ -1,0 +1,1 @@
+PHL ADM0 has had a fairly aggressive simplification (2%) applied to the source, as the number of vertices was inhibiting our on-line build processes as of gB 4.0.  This will be a target of improvements for future iterations of the product.
