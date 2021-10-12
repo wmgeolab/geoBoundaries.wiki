@@ -1,4 +1,4 @@
-Why this wiki: 
+Why this wiki (for SLV ADM2): 
 
 This layer was digitized from a drawing of El Salvador municipalities. This is the most frequently cited drawing
 and no other open source was available. However, the names of the municipalities are not included. That data was 
